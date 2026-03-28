@@ -1,0 +1,19 @@
+{
+  "name": "clauscii-marketplace",
+  "owner": {
+    "name": "pywoo2"
+  },
+  "metadata": {
+    "description": "Marketplace for clauscii — cute ASCII art for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "clauscii",
+      "source": {
+        "source": "github",
+        "repo": "pywoo2/clauscii"
+      },
+      "description": "Cute ASCII art for Claude Code. Random art on startup + /art command."
+    }
+  ]
+}
